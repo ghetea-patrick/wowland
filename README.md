@@ -1,13 +1,15 @@
 # Wowland
 
-*A shared foundation for all my projects.*
+*A little bit of everything, all in one place.*
 
-I'm building Wowland as a common development framework for my Python projects. It is meant to give each repository a consistent structure, shared conventions, and reusable quality-of-life tools, so the projects can grow separately while still speaking the same language.
+I'm building Wowland as a growing collection of useful scripts, snippets, experiments, and implementations from across my projects. It's where I keep things that are worth sharing, reusing, or simply having around.
 
-The idea is simple: one shared foundation, fewer repeated solutions, and a more consistent experience across everything I build.
+From Turing machines and quantum mechanics to debugging utilities, Python tools, and other engineering experiments, Wowland brings together the things I build along the way.
+
+Some ideas grow into projects of their own. Others are perfectly happy as a few useful lines of code. They all deserve a place somewhere.
 
 > [!NOTE]
-> **In development.** I'm establishing the conventions and tools that will gradually bring my projects together under a common structure.
+> **Growing collection.** I'm continuously adding implementations, experiments, and useful little tools as my other projects develop.
 
 > [!TIP]
-> Visit [wowland.org](https://wowland.org) for an overview of my projects and the latest updates.
+> Want to follow what I'm working on? Visit [wowland.org](https://wowland.org) for an overview of my projects and the latest updates.
